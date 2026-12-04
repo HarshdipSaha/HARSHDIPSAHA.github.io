@@ -89,6 +89,36 @@
       "thumb": "/img/gallery/15-s.webp",
       "w": 1600,
       "h": 1200
+    },
+    {
+      "src": "/img/gallery/16.webp",
+      "thumb": "/img/gallery/16-s.webp",
+      "w": 768,
+      "h": 1024
+    },
+    {
+      "src": "/img/gallery/17.webp",
+      "thumb": "/img/gallery/17-s.webp",
+      "w": 960,
+      "h": 1280
+    },
+    {
+      "src": "/img/gallery/18.webp",
+      "thumb": "/img/gallery/18-s.webp",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "src": "/img/gallery/19.webp",
+      "thumb": "/img/gallery/19-s.webp",
+      "w": 1024,
+      "h": 768
+    },
+    {
+      "src": "/img/gallery/20.webp",
+      "thumb": "/img/gallery/20-s.webp",
+      "w": 1024,
+      "h": 768
     }
   ],
   "projects": {
